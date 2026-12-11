@@ -1,4 +1,11 @@
-# SeedSent — Few-Shot LLM-Guided ABSA via Sequential DeBERTa-v3 Fine-Tuning
+# SeedSent — ABSA benchmarking (archived)
+
+> [!IMPORTANT]
+> **Archived.** This is an earlier snapshot of the same code. The maintained
+> version, with the scripts sorted into `src/`, `evaluation/`, `crawler/` and
+> `preprocessing/`, results and setup notes, is
+> **[Ooolaa/aspect-sentiment-analysis](https://github.com/Ooolaa/aspect-sentiment-analysis)**.
+> The only script not carried over is `compress.py`.
 
 Aspect-based sentiment analysis with a small labelled seed set: fine-tuning and benchmarking transformer models (DeBERTa-v3, mT5, SetFit) on public ABSA datasets, plus a preprocessing pipeline that turns scraped think-tank articles (Brookings, Hudson Institute) into sentence-level data ready for annotation in [brat](https://brat.nlplab.org/).
 
